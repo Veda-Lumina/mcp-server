@@ -1,6 +1,7 @@
 # Veda Lumina Model Context Protocol (MCP) Server
 
 [![Veda-Lumina/mcp-server MCP server](https://glama.ai/mcp/servers/Veda-Lumina/mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/Veda-Lumina/mcp-server)
+[![M8ven Score](https://m8ven.ai/badge/mcp/veda-lumina-mcp-server-73966f?v=ad967fedfb3e44da2f16c4588965621f)](https://m8ven.ai/mcp/veda-lumina-mcp-server-73966f?s=readme)
 
 Official Model Context Protocol (MCP) Server for **Veda Lumina** (https://www.vedalumina.com).
 
